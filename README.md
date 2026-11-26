@@ -1,2 +1,7 @@
 # Bu-mening-loyiham-
-Bu mening birinchi loyiham. Xatolar bo'lsa uzur. 
+## Bu mening Ai haqidagi loyiham 
+** Ai ning funksiyalari **
+- video yaratish
+- rasm yaratish
+- savollarga javob berish
+  
